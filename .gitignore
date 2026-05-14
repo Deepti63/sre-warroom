@@ -1,0 +1,11 @@
+# secrets — never commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+sre-env/
+
+# output files (generated, not source)
+output/
